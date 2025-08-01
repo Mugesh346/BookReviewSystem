@@ -1,0 +1,52 @@
+*{
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.bookDetails .title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#b75a48;
+    padding: 20px 26px;
+    border-radius: 5px;
+    color: #e8ecd6;
+    z-index: 2;
+}
+.booksimage{
+    z-index: 5;
+    position: relative;
+    bottom: 200px;
+    width: 140px;
+    height: 120px;
+    left: 10px;
+}
+.reviews{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.reviews div{
+    border: 1px solid darkgray;
+    width: 300px;
+    padding: 10px 26px;
+    border-radius: 5px;
+    margin-top: 20px;
+   
+}
+.back img{
+    width: 50px;
+    height: 50px;
+    border-radius: 20px;
+}
+.back img:hover{
+    background-color: #e0637e;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.back{
+    border-radius: 100px;
+    border: none;
+    background-color: white;
+   
+}
