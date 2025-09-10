@@ -1,148 +1,324 @@
-body{
-    margin: 0%;
-    top: 0%;
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
 }
+
 .mainContainer {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    
-  }
-  
+  min-height: 100vh;
+}
+
+.header {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.header a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header a:hover {
+  color: #e9ecef;
+}
+
+.header img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.header input {
+  padding: 10px 15px;
+  width: 300px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  font-size: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logIn {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.header button {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Removed emoji for professional look */
+
+.header button:hover {
+  background: linear-gradient(135deg, #218838, #17a2b8);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.logIn .signIn {
+  background: linear-gradient(135deg, #17a2b8, #20c997);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.logIn .signIn:hover {
+  background: linear-gradient(135deg, #138496, #17a2b8);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bookList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  margin-top: 100px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.bookCard {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bookCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.bookCard img {
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.bookCard h2 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.bookCard p {
+  font-size: 14px;
+  color: #666;
+  margin: 5px 0;
+}
+
+.library img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  filter: brightness(0.7);
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 40px 0;
+  padding: 20px;
+}
+
+.next, .back {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 20;
+}
+
+.next::before {
+  content: "Next";
+}
+
+.back::before {
+  content: "Previous";
+}
+
+.next:hover, .back:hover {
+  background: linear-gradient(135deg, #34495e, #2c3e50);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.next img, .back img {
+  display: none; /* Hide images, use CSS icons */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
   .header {
-    background-color: #f5f5f5;
-    background-color: white;
-    padding: 20px 16px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: fixed;
-    top: 0;
-    margin: 0%;
-    width: 98%;
-    z-index: 6;
-    
-  }
-  .header a{
-    display: flex;
-    align-items: center;
-    text-decoration: none;
-    color: black;
-    gap: 10px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 22px;
-  }
-  
-  .header img {
-    width: 40px;
-    height: 40px;
-  }
-  
-  .header input {
-    padding: 5px;
-    width: 250px;
-    border-radius: 10px;
-    border: 1px solid darkgrey;
-  }
-  
-  .logIn button {
-    margin-left: 10px;
-  }
-  
-  .bookList {
-    display: flex;
+    padding: 10px 15px;
     flex-wrap: wrap;
+    gap: 10px;
   }
-  
-  .bookCard {
-    border: 1px solid #ccc;
-    margin: 10px;
-    padding: 10px;
+
+  .header a {
+    font-size: 20px;
+  }
+
+  .header input {
     width: 200px;
   }
-  
-  .addBookForm input,
-  .addBookForm textarea {
-    width: 120%;
-    margin: 10px 0;
+
+  .logIn {
+    gap: 5px;
   }
-  
-  .addBookForm button {
-    padding: 10px 20px;
-  }
-  
-  .bookDetails {
-    padding: 20px;
-  }
-  .logo{
-    display: flex;
-    align-items: center;
-    text-decoration: none;
-    color: black;
-    gap: 7px;
-    font-size:20px;
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-  }
-  .header button{
-    background-color: #cd3428;
+
+  .header button, .logIn .signIn {
     padding: 10px 16px;
-    border: none;
-    border-radius: 7px;
-    font-weight: bold;
-    color: white;
+    font-size: 14px;
   }
-  .header button:hover{
-    background-color: #e63a2e;
-    cursor: pointer;
+
+  .bookList {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 15px;
+    margin-top: 120px;
   }
-  .logIn .signIn{
-    background-color: rgb(192, 187, 187);
-    color: black;
+
+  .bookCard {
+    padding: 15px;
   }
-  .logIn .signIn:hover{
-    background-color: rgb(156, 153, 153);
+
+  .bookCard img {
+    width: 80px;
+    height: 120px;
   }
-  .bookCard{
-    text-decoration: none;
-    color: black;
+
+  .bookCard h2 {
+    font-size: 16px;
   }
-.bookList{
-  display: flex;
-  margin-left: 130px;
- position: relative;
- bottom: 100px;
-  row-gap: 30px;
-  column-gap: 30px;
-  margin-top: 150px;
-z-index: 5;
-padding: 10px 10px;
+
+  .pagination {
+    gap: 10px;
+    padding: 15px;
   }
-  .library img{
-   width: 100%;
-   height: 500px;
-   filter: blur(0.8px)
+
+  .next, .back {
+    padding: 10px 15px;
+    font-size: 14px;
   }
-  .next img{
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 8px 10px;
+  }
+
+  .header a {
+    font-size: 18px;
+    gap: 5px;
+  }
+
+  .header img {
     width: 35px;
     height: 35px;
   }
-  .next{
-    border-radius: 20px;
-    border: none;
-    position: relative;
-    left: 95%;
+
+  .header input {
+    width: 150px;
+    padding: 8px 12px;
   }
-  .next:hover{
-    background-color: #e63a2e;
-    transition: 0.5s;
+
+  .header button, .logIn .signIn {
+    padding: 8px 12px;
+    font-size: 12px;
   }
-  .back img{
-    width: 35px;
-    height: 35px;
+
+  .bookList {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 10px;
+    margin-top: 100px;
   }
-  .back{
-    border-radius: 20px;
-    border: none;
-    position: relative;
-    
+
+  .bookCard {
+    padding: 10px;
   }
+
+  .bookCard img {
+    width: 60px;
+    height: 90px;
+  }
+
+  .bookCard h2 {
+    font-size: 14px;
+  }
+
+  .bookCard p {
+    font-size: 12px;
+  }
+
+  .pagination {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .next, .back {
+    width: 100%;
+    justify-content: center;
+  }
+}
+.header .logIn{
+  position: relative;
+  right: 40px;
+}

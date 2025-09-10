@@ -18,7 +18,7 @@ const BookDetails = () => {
     const fetchBook = async () => {
       try {
         const data = await getBookById(id);
-        setBook(data.books); // Set initial book data
+        setBook(data.books);  // Set initial book data
       } catch (err) {
         setError('Failed to load book details');
         console.error('Error:', err);
